@@ -1,24 +1,16 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/refs/heads/master/guiatv.xml,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml" refresh="3600"
 #EXTVLCOPT:network-caching=1000
 
-#EXTINF:-1 group-title="F1" tvg-id="UPDATE" tvg-logo="https://img.freepik.com/free-photo/latest-news-subscribe-update_53876-120299.jpg", ACTUALIZADO 02/12 17:15
+#EXTINF:-1 group-title="F1" tvg-id="UPDATE" tvg-logo="https://img.freepik.com/free-photo/latest-news-subscribe-update_53876-120299.jpg", ACTUALIZADO 02/12 21:30
 acestream://d6281d4e6310269b416180442a470d
 
 #EXTINF:-1 group-title="F1" tvg-id="DAZN F1 HD" tvg-logo="https://pbs.twimg.com/profile_images/1545704109545848834/siqC9l3g_400x400.jpg", DAZN F1 
-acestream://5edc7f666fa59e18f3b6c6f2631f353f0e6adf2e
-#EXTINF:-1 group-title="F1" tvg-id="DAZN F1 HD" tvg-logo="https://pbs.twimg.com/profile_images/1545704109545848834/siqC9l3g_400x400.jpg", DAZN F1 
-acestream://bbbd1b53d1ab40f0a289ed638784cca08a1439b2
-#EXTINF:-1 group-title="F1" tvg-id="DAZN F1 HD" tvg-logo="https://pbs.twimg.com/profile_images/1545704109545848834/siqC9l3g_400x400.jpg", DAZN F1 
-acestream://463e67b7b81a6f38a84dd5df3c522ed73b4f421c
-#EXTINF:-1 group-title="F1" tvg-id="DAZN F1 HD" tvg-logo="https://pbs.twimg.com/profile_images/1545704109545848834/siqC9l3g_400x400.jpg", DAZN F1 
-#acestream://f16d68fa5ff64f3894a45062ca28e4e66f142c6a
+#acestream://5edc7f666fa59e18f3b6c6f2631f353f0e6adf2e
+
 
 #EXTINF:-1 group-title="MOTOGP" tvg-id="DAZN MOTOGP" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE6okPA75sV_hMr-Pc5o21P0Xrv577gk9E2MWN_g4ASw&s=10", DAZN MotoGp
-acestream://36e61c0f5bf9c83ef3bfe9777e3d2f7d9e8e62df
-#EXTINF:-1 group-title="MOTOGP" tvg-id="DAZN MOTOGP" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE6okPA75sV_hMr-Pc5o21P0Xrv577gk9E2MWN_g4ASw&s=10", DAZN MotoGp
-acestream://9ad6aa4ed4683e7ea58bf1de241516e1fcd886ef
-#EXTINF:-1 group-title="MOTOGP" tvg-id="DAZN MOTOGP" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE6okPA75sV_hMr-Pc5o21P0Xrv577gk9E2MWN_g4ASw&s=10", DAZN MotoGp
-acestream://4c5edd25e0b77512172aa1b06c55773ff0d8ceb1
+#acestream://36e61c0f5bf9c83ef3bfe9777e3d2f7d9e8e62df
+
 
 #EXTINF:-1 group-title="DAZN" tvg-id="DAZN 1 HD" tvg-logo="https://i.imgur.com/alzVFEm.png" ,DAZN 1 
 acestream://6e79104b1f7e6445a2ba606bc66bebd1cca0e894
@@ -35,17 +27,17 @@ acestream://ad380a73cab257edea9eb676d24c8be5ff70ca7b
 acestream://0d7002051dccb87105798f17d40baf2cc201a1a0
 
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://telegra.ph/file/083da39b90492923b30d4.jpg" ,DAZN LaLiga  
-acestream://fb3b18df795712466fb645236c32f0d96457da8a 
+acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a 
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://telegra.ph/file/083da39b90492923b30d4.jpg" ,DAZN LaLiga  
-acestream://330f62a0032b8fa6de9c4ff10ec307f3c9a64bba
+acestream://45ee8e08bb341a56b2ed36da327e2e9fee54d13e
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://telegra.ph/file/083da39b90492923b30d4.jpg" ,DAZN LaLiga  
-acestream://ddbaea5fa3e707d2bd3f94b1dca30c1130f86783
+acestream://f43ef903dc750610978b47df47a0cb389413fe61
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://telegra.ph/file/083da39b90492923b30d4.jpg" ,DAZN LaLiga  
-acestream://474c09e3e2f551d97b6da4f08ba903799cf7e8e2
+acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://telegra.ph/file/083da39b90492923b30d4.jpg" ,DAZN LaLiga  
-acestream://fb3b18df795712466fb645236c32f0d96457da8a
+acestream://36cad67fed5a739757a9db844a551aa845a8d51b
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://telegra.ph/file/083da39b90492923b30d4.jpg" ,DAZN LaLiga 
-acestream://330f62a0032b8fa6de9c4ff10ec307f3c9a64bba 
+acestream://4903ca695edb64bc72ae29eb85a5333ba0139537 
 
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga 2 HD" tvg-logo="https://telegra.ph/file/94036fc98a0d900cc62a5.jpg" ,DAZN LaLiga 2  
 acestream://4ef8d5f781b709d479cfc3961de9c92f0f0dcb0c
