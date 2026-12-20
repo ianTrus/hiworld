@@ -1,7 +1,7 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/refs/heads/master/guiatv.xml,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml" refresh="3600"
 #EXTVLCOPT:network-caching=1000
 
-#EXTINF:-1 group-title="F1" tvg-id="UPDATE" tvg-logo="https://img.freepik.com/free-photo/latest-news-subscribe-update_53876-120299.jpg", ACTUALIZADO 19/12 22:20
+#EXTINF:-1 group-title="F1" tvg-id="UPDATE" tvg-logo="https://img.freepik.com/free-photo/latest-news-subscribe-update_53876-120299.jpg", ACTUALIZADO 20/12 16:40
 acestream://d6281d4e6310269b416180442a470d
 
 #EXTINF:-1 group-title="F1" tvg-id="DAZN F1 HD" tvg-logo="https://pbs.twimg.com/profile_images/1545704109545848834/siqC9l3g_400x400.jpg", DAZN F1 
@@ -13,31 +13,31 @@ acestream://d6281d4e6310269b416180442a470d
 
 
 #EXTINF:-1 group-title="DAZN" tvg-id="DAZN 1 HD" tvg-logo="https://i.imgur.com/alzVFEm.png" ,DAZN 1 
-acestream://8984eba370167ec1dbaf7e1a3625f7390a1fa5de
+acestream://b1a7a812a1640307edb27f275e6b7c5a92568fc2
 #EXTINF:-1 group-title="DAZN" tvg-id="DAZN 1 HD" tvg-logo="https://i.imgur.com/alzVFEm.png" ,DAZN 1
-acestream://6a8dcbc3a3b9e81fa365cd754e51ea72f9c2c4d3
+acestream://132687edeb841ae5bb15955be2e2c210c6e7d6e6
 
 #EXTINF:-1 group-title="DAZN" tvg-id="DAZN 2 HD" tvg-logo="https://i.imgur.com/m2YgWg7.png" ,DAZN 2
-acestream://716a1ac0a0145f58fcf956f4f0f498cda3508a7b
+acestream://bb2d66e9e35c23e2b0d5e5eec1c9b3ede4296bdc
 
 #EXTINF:-1 group-title="DAZN" tvg-id="DAZN 3 HD" tvg-logo="https://i.imgur.com/shO9BrB.png" ,DAZN 3
-acestream://63633adafa955d7d720e0f2753b4b59185056dcb
+acestream://d5e95b6c9ca37d3691a06c845b77d4f2e8b78b67
 
 #EXTINF:-1 group-title="DAZN" tvg-id="DAZN 4 HD" tvg-logo="https://i.imgur.com/m7ga8bU.png" ,DAZN 4
-acestream://3c227be414f842fa42b2df6b1f604a9afe43bcf5
+acestream://84d4a97e05e2bd5885eb9b0bc07aa95e8f4f079d
 
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://telegra.ph/file/083da39b90492923b30d4.jpg" ,DAZN LaLiga  
-acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a 
+acestream://3b3634a62aefad855c4ef988797430e11792e551 
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://telegra.ph/file/083da39b90492923b30d4.jpg" ,DAZN LaLiga  
-acestream://45ee8e08bb341a56b2ed36da327e2e9fee54d13e
+acestream://3bfecb2b7552ad6956bf9f2e489d7dbb58f149af
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://telegra.ph/file/083da39b90492923b30d4.jpg" ,DAZN LaLiga  
-acestream://f43ef903dc750610978b47df47a0cb389413fe61
+acestream://6bdb9b7e3dd3a9a1e53ab962ac681db6219c54a8
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://telegra.ph/file/083da39b90492923b30d4.jpg" ,DAZN LaLiga  
-acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
+acestream://645dc3b0e135e5e0a354d81f7f6faaf32561700b
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://telegra.ph/file/083da39b90492923b30d4.jpg" ,DAZN LaLiga  
-acestream://d617b21308586dd2e7519d100908373e016d10d6
+#acestream://d617b21308586dd2e7519d100908373e016d10d6
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://telegra.ph/file/083da39b90492923b30d4.jpg" ,DAZN LaLiga 
-acestream://fcd7621df513f600652b4813d5d8fd1daed60058 
+#acestream://fcd7621df513f600652b4813d5d8fd1daed60058 
 
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga 2 HD" tvg-logo="https://telegra.ph/file/94036fc98a0d900cc62a5.jpg" ,DAZN LaLiga 2  
 acestream://4ef8d5f781b709d479cfc3961de9c92f0f0dcb0c
@@ -45,19 +45,19 @@ acestream://4ef8d5f781b709d479cfc3961de9c92f0f0dcb0c
 acestream://34d4ed86aa5e56a84b151a80f6904605a0f77854
 
 #EXTINF:-1 group-title="LaLiga" tvg-id="LaLiga por Movistar Plus+" tvg-logo="https://telegra.ph/file/ede750e0a9de6e726a3f7.jpg" ,M+ LaLiga  
-acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+acestream://1fa594e33630eb69d67c4351704f74f91e4b5c3a
 #EXTINF:-1 group-title="LaLiga" tvg-id="LaLiga por Movistar Plus+" tvg-logo="https://telegra.ph/file/ede750e0a9de6e726a3f7.jpg" ,M+ LaLiga  
-acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+acestream://3f3a445cb430731b4b2ed64f5b8836d9e1efab89
 #EXTINF:-1 group-title="LaLiga" tvg-id="LaLiga por Movistar Plus+" tvg-logo="https://telegra.ph/file/ede750e0a9de6e726a3f7.jpg" ,M+ LaLiga  
-acestream://2aac40ea49f27285e810735b3a17c8fc8c4969cd
+acestream://bd49245aabf870196425d318f2df3a08ab1fee95
 #EXTINF:-1 group-title="LaLiga" tvg-id="LaLiga por Movistar Plus+" tvg-logo="https://telegra.ph/file/ede750e0a9de6e726a3f7.jpg" ,M+ LaLiga  
-acestream://b91951d96a8365cb27a6820f40987a381d409497
+acestream://f660e3a54a5430377416880af26cb820c806a030
 #EXTINF:-1 group-title="LaLiga" tvg-id="LaLiga por Movistar Plus+" tvg-logo="https://telegra.ph/file/ede750e0a9de6e726a3f7.jpg" ,M+ LaLiga  
-acestream://ad0e71b61c642f5586edaac5310f73243b28874e
+acestream://d303159b5547a464ed870d881a37c90fac96d764
 #EXTINF:-1 group-title="LaLiga" tvg-id="LaLiga por Movistar Plus+" tvg-logo="https://telegra.ph/file/ede750e0a9de6e726a3f7.jpg" ,M+ LaLiga  
-acestream://2a5128d0fda82161ceb5c5ac76a7ff8f6eaf3a46
+acestream://e21fad511c4de5bbb07f0e16fda7d3841f5d9c63
 #EXTINF:-1 group-title="LaLiga" tvg-id="LaLiga por Movistar Plus+" tvg-logo="https://telegra.ph/file/ede750e0a9de6e726a3f7.jpg" ,M+ LaLiga  
-acestream://4446cf1f02bb2f26cb6cacde0fa9c02eee7d0fcd
+acestream://4d5be4a9ac0640abdaae6055e95733c7b21b799b
 
 #EXTINF:-1 group-title="LaLiga" tvg-id="LaLiga 2 por Movistar Plus+" tvg-logo="https://telegra.ph/file/954f096c5f1cb382e50f7.jpg" ,M+ LaLiga 2 
 acestream://2edbaced018a9b39fd66c695a0bdca5d9d54f667
@@ -114,7 +114,7 @@ acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
 #acestream://bf10192dc72a98ee835a1b7ccac8b27737d02f25
 
 #EXTINF:-1 group-title="M+ Deportes" tvg-id="Movistar Plus HD" tvg-logo="https://telegra.ph/file/9a0d68a169f207c184eca.png" ,M Plus+ 
-acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
+acestream://e10b50f9bf080aab7d17b74e13d55d3a0bcdb2cb
 #EXTINF:-1 group-title="M+ Deportes" tvg-id="Movistar Plus HD" tvg-logo="https://telegra.ph/file/9a0d68a169f207c184eca.png" ,M Plus+
 acestream://423d84a999fde31dd1cebad55a55ae7160664b21
 
@@ -127,26 +127,26 @@ acestream://caa915f4f9dc9cd3a0eff5c2c02ed5a6a8476820
 acestream://22ed339fb4f878ab562a434d847dd7849736794f
 
 #EXTINF:-1 group-title="DAZN" tvg-id="DAZN BALONCESTO" tvg-logo="https://i.ibb.co/yBknnyGD/dazn-baloncesto.png"  ,DAZN BALONCESTO
-acestream://9e3073eabea327c06291bf8aac06379c0c93f2ac
+acestream://0aebb24ca675189761f41f7b53a8fc02a0c5bdde
 #EXTINF:-1 group-title="DAZN" tvg-id="DAZN BALONCESTO" tvg-logo="https://i.ibb.co/yBknnyGD/dazn-baloncesto.png"  ,DAZN BALONCESTO
 acestream://1020bfc5ec9a2c1b668cce2c9d04e1bc2ca9b944
 
 #EXTINF:-1 group-title="DAZN" tvg-id="DAZN BALONCESTO 2" tvg-logo="https://i.ibb.co/yBknnyGD/dazn-baloncesto.png"  ,DAZN BALONCESTO 2
-acestream://2cf76f100aca51839e1d7ca7109678e5b8ce2bb9
+acestream://2acb4ae850f2726370bd35aaa376af3c07842ae7
 
 #EXTINF:-1 group-title="DAZN" tvg-id="DAZN BALONCESTO 3" tvg-logo="https://i.ibb.co/yBknnyGD/dazn-baloncesto.png"  ,DAZN BALONCESTO 3
-acestream://ed3090e6a99b4a69a49d0deb16f2f181e3317290
+acestream://4ec6b90ce1d7a7277cb7477100793096145db57f
 
 #EXTINF:-1 group-title="BALONCESTO" tvg-id="M+ BALONCESTO" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png"  ,M+ BALONCESTO
-acestream://60f0b193dc279cec051cfd93a36bdc62b7087edd
+acestream://a6664ba0ccb4d0c95fe772ed2fbd87fb402036cc
 #EXTINF:-1 group-title="BALONCESTO" tvg-id="M+ BALONCESTO" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png"  ,M+ BALONCESTO
-acestream://e12c43fb7682a16dcee666b3e7563540ad61dab2
+acestream://efbd5142d76654cd6a8cfca267c00c02ab8aa4a0
 
 #EXTINF:-1 group-title="BALONCESTO" tvg-id="M+ BALONCESTO 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png"  ,M+ BALONCESTO 2
-acestream://de8a95f3fe13c8e8350d0cc42356c2e97f2ea373
+acestream://5df103dc969a9395a27d9cfc8366fcbd85fc063c
 
 #EXTINF:-1 group-title="BALONCESTO" tvg-id="M+ BALONCESTO 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png"  ,M+ BALONCESTO 3
-acestream://6d493da11517de648f00646c3040d1c8fce91f4a
+acestream://7054dc430d2e8cc13f2d4a726c744f9b68cd7d3a
 
 
 #EXTINF:-1 group-title="Tennis Channel" tvg-id="Tennis Channel" tvg-logo="https://i.ibb.co/whyD5CrD/the-tennis-channel-logo.jpg" ,Tennis Channel
